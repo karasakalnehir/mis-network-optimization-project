@@ -1,0 +1,11 @@
+Maximum Flow Value: 90
+
+Flow Distribution:
+S: {'DC1': 40, 'DC2': 30, 'CDN': 20}
+DC1: {'LB1': 25, 'DB': 15}
+DC2: {'LB1': 5, 'LB2': 25}
+CDN: {'T': 20}
+LB1: {'T': 30}
+DB: {'T': 15, 'LB2': 0}
+LB2: {'T': 25}
+T: {}

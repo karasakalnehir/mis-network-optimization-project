@@ -1,0 +1,13 @@
+source,target,capacity
+S,DC1,40
+S,DC2,35
+S,CDN,20
+DC1,LB1,25
+DC1,DB,15
+DC2,LB1,10
+DC2,LB2,25
+CDN,T,20
+LB1,T,30
+LB2,T,25
+DB,T,15
+DB,LB2,10
